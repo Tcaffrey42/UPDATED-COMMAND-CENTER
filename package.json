@@ -1,0 +1,12 @@
+{
+  "name": "commandcenter-v2-13-staging",
+  "version": "2.13.0",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build-env.js",
+    "start": "npx serve ."
+  },
+  "devDependencies": {
+    "serve": "latest"
+  }
+}
